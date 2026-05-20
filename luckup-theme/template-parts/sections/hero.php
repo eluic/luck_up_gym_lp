@@ -22,13 +22,6 @@ $cta_text   = esc_html( luckup_get( 'luckup_cta_text', 'LINEで無料相談す�
 	<div class="hero__overlay"></div>
 
 	<div class="hero__content container">
-		<!-- Trust Labels -->
-		<div class="hero__labels fade-up">
-			<span class="hero__label">📍 南城市</span>
-			<span class="hero__label">🔰 初心者歓迎</span>
-			<span class="hero__label">🤲 整体対応</span>
-		</div>
-
 		<!-- Main Copy -->
 		<h1 class="hero__catch fade-up" style="--delay:.1s">
 			<?php echo nl2br( esc_html( $catch ) ); ?>
