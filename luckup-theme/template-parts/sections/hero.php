@@ -7,8 +7,9 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-$hero_img   = esc_url( luckup_get( 'luckup_hero_image', LUCKUP_URI . '/assets/img/hero.jpg' ) );
-$catch      = luckup_get( 'luckup_hero_catch', "初心者女性でも安心\n3ヶ月で変わるパーソナルジム" );
+$hero_img    = esc_url( luckup_get( 'luckup_hero_image', LUCKUP_URI . '/assets/img/hero.jpg' ) );
+$hero_img_sp = esc_url( luckup_get( 'luckup_hero_image_sp', LUCKUP_URI . '/assets/img/hero-sp.jpg' ) );
+$catch       = luckup_get( 'luckup_hero_catch', "初心者女性でも安心\n3ヶ月で変わるパーソナルジム" );
 $sub        = luckup_get( 'luckup_hero_sub', '運動が苦手でも大丈夫。"鍛える×整える"で無理なく理想の身体へ' );
 $offer      = luckup_get( 'luckup_offer_text', '🎁 今だけ 入会金無料 ＋ 整体1回プレゼント' );
 $line_url   = esc_url( luckup_get( 'luckup_line_url', '#' ) );
@@ -16,9 +17,11 @@ $cta_text   = esc_html( luckup_get( 'luckup_cta_text', 'LINEで無料相談す�
 ?>
 
 <section class="hero" id="hero" aria-label="ファーストビュー">
-	<!-- Background Image -->
-	<div class="hero__bg" role="img" aria-label="パーソナルトレーニング風景"
+	<!-- Background Image: PC / SP -->
+	<div class="hero__bg hero__bg--pc" role="img" aria-label="パーソナルトレーニング風景"
 		 style="background-image:url('<?php echo $hero_img; ?>')"></div>
+	<div class="hero__bg hero__bg--sp" role="img" aria-label="パーソナルトレーニング風景"
+		 style="background-image:url('<?php echo $hero_img_sp; ?>')"></div>
 	<div class="hero__overlay"></div>
 
 	<div class="hero__content container">

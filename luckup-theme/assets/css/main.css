@@ -489,8 +489,18 @@ strong { font-weight: var(--fw-bold); }
   background-size: cover;
   background-position: center 30%;
   background-repeat: no-repeat;
-  /* Placeholder gradient when no image */
   background-color: var(--c-dark);
+}
+
+/* PC image: visible on desktop, hidden on mobile/tablet */
+.hero__bg--sp { display: none; }
+
+@media (max-width: 768px) {
+  .hero__bg--pc { display: none; }
+  .hero__bg--sp {
+    display: block;
+    background-position: center 20%;
+  }
 }
 
 .hero__overlay {
