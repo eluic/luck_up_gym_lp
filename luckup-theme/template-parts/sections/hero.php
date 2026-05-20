@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-$hero_img   = esc_url( luckup_get( 'luckup_hero_image', LUCKUP_URI . '/assets/img/hero-placeholder.jpg' ) );
+$hero_img   = esc_url( luckup_get( 'luckup_hero_image', LUCKUP_URI . '/assets/img/hero.jpg' ) );
 $catch      = luckup_get( 'luckup_hero_catch', "初心者女性でも安心\n3ヶ月で変わるパーソナルジム" );
 $sub        = luckup_get( 'luckup_hero_sub', '運動が苦手でも大丈夫。"鍛える×整える"で無理なく理想の身体へ' );
 $offer      = luckup_get( 'luckup_offer_text', '🎁 今だけ 入会金無料 ＋ 整体1回プレゼント' );
