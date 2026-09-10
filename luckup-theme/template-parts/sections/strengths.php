@@ -11,11 +11,11 @@ $line_url   = esc_url( luckup_get( 'luckup_line_url', '#' ) );
 $cta_text   = esc_html( luckup_get( 'luckup_cta_text', 'LINEで無料相談する' ) );
 $offer      = luckup_get( 'luckup_offer_text', '🎁 今だけ 入会金無料 ＋ 整体1回プレゼント' );
 
-$icons = array(
-	1 => '<svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="14" r="8"/><path d="M10 40c0-7.732 6.268-14 14-14s14 6.268 14 14"/><circle cx="38" cy="14" r="5" opacity=".5"/></svg>',
-	2 => '<svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 4l4 8h8l-6 6 2 8-8-4-8 4 2-8-6-6h8z"/><path d="M8 34c4-4 8-2 12-2s8-2 12 2" stroke-dasharray="3 3"/><path d="M16 42h16" stroke-linecap="round"/></svg>',
-	3 => '<svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 44c11.046 0 20-8.954 20-20S35.046 4 24 4 4 12.954 4 24s8.954 20 20 20z"/><path d="M16 24l6 6 10-12"/></svg>',
-	4 => '<svg viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="8" width="36" height="32" rx="4"/><path d="M6 16h36"/><circle cx="24" cy="30" r="6"/><path d="M21 30l2 2 4-4"/></svg>',
+$images = array(
+	1 => array( 'src' => LUCKUP_URI . '/assets/img/strength-01.jpg', 'alt' => 'パーソナルトレーニング風景' ),
+	2 => array( 'src' => LUCKUP_URI . '/assets/img/strength-02.jpg', 'alt' => '整体施術風景' ),
+	3 => array( 'src' => LUCKUP_URI . '/assets/img/strength-03.jpg', 'alt' => '食事制限なしのイメージ' ),
+	4 => array( 'src' => LUCKUP_URI . '/assets/img/strength-04.jpg', 'alt' => 'ジムメンバーの笑顔' ),
 );
 
 $defaults = array(
@@ -51,8 +51,8 @@ $defaults = array(
 				$desc  = esc_html( luckup_get( "luckup_strength_{$i}_desc", $defaults[ $i ]['desc'] ) );
 			?>
 			<article class="strength-card fade-up" style="--delay:<?php echo ( $i - 1 ) * 0.1; ?>s">
-				<div class="strength-card__icon" aria-hidden="true">
-					<?php echo $icons[ $i ]; ?>
+				<div class="strength-card__photo">
+					<img src="<?php echo esc_url( $images[ $i ]['src'] ); ?>" alt="<?php echo esc_attr( $images[ $i ]['alt'] ); ?>" width="400" height="300" loading="lazy">
 				</div>
 				<span class="strength-card__num"><?php echo str_pad( $i, 2, '0', STR_PAD_LEFT ); ?></span>
 				<h3 class="strength-card__title"><?php echo $title; ?></h3>
