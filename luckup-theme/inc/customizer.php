@@ -68,7 +68,7 @@ add_action( 'customize_register', function ( WP_Customize_Manager $wp_customize 
 	$add( 'luckup_cta', 'LINE / CTA 設定', array(
 		'luckup_line_url' => array(
 			'label'   => 'LINE リンク URL',
-			'default' => 'https://lin.ee/xxxxxxxxx',
+			'default' => 'https://line.me/R/ti/p/@624qxjzs?oat_content=url'default' => 'https://lin.ee/xxxxxxxxx'ts=11141516',
 		),
 		'luckup_cta_text' => array(
 			'label'   => 'CTA ボタン文言',

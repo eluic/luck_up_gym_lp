@@ -12,7 +12,7 @@ $hero_img_sp = esc_url( luckup_get( 'luckup_hero_image_sp', LUCKUP_URI . '/asset
 $catch       = luckup_get( 'luckup_hero_catch', "初心者女性でも安心\n3ヶ月で変わるパーソナルジム" );
 $sub        = luckup_get( 'luckup_hero_sub', '運動が苦手でも大丈夫。"鍛える×整える"で無理なく理想の身体へ' );
 $offer      = luckup_get( 'luckup_offer_text', '🎁 今だけ 入会金無料 ＋ 整体1回プレゼント' );
-$line_url   = esc_url( luckup_get( 'luckup_line_url', '#' ) );
+$line_url   = esc_url( luckup_get( 'luckup_line_url', 'https://line.me/R/ti/p/@624qxjzs?oat_content=urlluckup_get( 'luckup_line_url', '#' )ts=11141516' ) );
 $cta_text   = esc_html( luckup_get( 'luckup_cta_text', 'LINEで無料相談する' ) );
 ?>
 
