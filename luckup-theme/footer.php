@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-$instagram = esc_url( luckup_get( 'luckup_trainer_instagram', 'https://www.instagram.com/' ) );
+$instagram = esc_url( luckup_get( 'luckup_trainer_instagram', 'https://www.instagram.com/luck_up_gym/' ) );
 ?>
 
 <!-- ======== FOOTER ======== -->

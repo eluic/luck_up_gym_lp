@@ -12,7 +12,7 @@ $role      = esc_html( luckup_get( 'luckup_trainer_role', 'パーソナルトレ
 $message   = esc_html( luckup_get( 'luckup_trainer_message', '健康を通して人生を変えるサポートをしたい' ) );
 $bio       = esc_html( luckup_get( 'luckup_trainer_bio', '' ) );
 $photo     = esc_url( luckup_get( 'luckup_trainer_photo', LUCKUP_URI . '/assets/img/trainer.jpg' ) );
-$instagram = esc_url( luckup_get( 'luckup_trainer_instagram', 'https://www.instagram.com/' ) );
+$instagram = esc_url( luckup_get( 'luckup_trainer_instagram', 'https://www.instagram.com/luck_up_gym/' ) );
 ?>
 
 <section class="trainer" id="trainer" aria-label="トレーナー紹介">

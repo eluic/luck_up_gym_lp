@@ -210,7 +210,7 @@ add_action( 'customize_register', function ( WP_Customize_Manager $wp_customize 
 		),
 		'luckup_trainer_instagram' => array(
 			'label'   => 'Instagram URL',
-			'default' => 'https://www.instagram.com/',
+			'default' => 'https://www.instagram.com/luck_up_gym/',
 		),
 	), 70 );
 
