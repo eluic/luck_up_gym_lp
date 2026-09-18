@@ -1556,12 +1556,19 @@ strong { font-weight: var(--fw-bold); }
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+  aspect-ratio: 16 / 9;
 }
 
 .access__map iframe {
   display: block;
   width: 100%;
-  min-height: 350px;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .access__map {
+    aspect-ratio: 4 / 3;
+  }
 }
 
 /* ----------------------------------------------------------------

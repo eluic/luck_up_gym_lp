@@ -66,13 +66,13 @@ $map_url    = luckup_get( 'luckup_map_embed', '' );
 			<div class="access__map fade-up" style="--delay:.15s">
 				<?php if ( $map_url ) : ?>
 				<iframe src="<?php echo esc_url( $map_url ); ?>"
-						width="100%" height="400" style="border:0;" allowfullscreen=""
-						loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+						width="100%" height="100%" style="border:0;" allowfullscreen=""
+						loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
 						title="LUCK UP GYM 地図"></iframe>
 				<?php else : ?>
-				<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3581.8!2d127.77!3d26.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34e5699ff1111111%3A0x1111111111111111!2z5rKW57iE55yM5Y2X5Z-O5biC!5e0!3m2!1sja!2sjp!4v1"
-						width="100%" height="400" style="border:0;" allowfullscreen=""
-						loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+				<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.844462576469!2d127.7940596!3d26.1691945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd8d7e6e66f4ebdd%3A0x72e3d35507687616!2sLUCK%20UP%20GYM!5e0!3m2!1sja!2sjp!4v1789699881378!5m2!1sja!2sjp"
+						width="100%" height="100%" style="border:0;" allowfullscreen=""
+						loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
 						title="LUCK UP GYM 地図"></iframe>
 				<?php endif; ?>
 			</div>
