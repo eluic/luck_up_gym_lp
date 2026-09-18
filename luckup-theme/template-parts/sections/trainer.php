@@ -11,7 +11,7 @@ $name      = esc_html( luckup_get( 'luckup_trainer_name', '具志堅 瑛祐' ) )
 $role      = esc_html( luckup_get( 'luckup_trainer_role', 'パーソナルトレーナー / 整体師' ) );
 $message   = esc_html( luckup_get( 'luckup_trainer_message', '健康を通して人生を変えるサポートをしたい' ) );
 $bio       = esc_html( luckup_get( 'luckup_trainer_bio', '' ) );
-$photo     = esc_url( luckup_get( 'luckup_trainer_photo', LUCKUP_URI . '/assets/img/trainer-placeholder.jpg' ) );
+$photo     = esc_url( luckup_get( 'luckup_trainer_photo', LUCKUP_URI . '/assets/img/trainer.jpg' ) );
 $instagram = esc_url( luckup_get( 'luckup_trainer_instagram', 'https://www.instagram.com/' ) );
 ?>
 
