@@ -72,13 +72,17 @@ add_action( 'wp_enqueue_scripts', function () {
 		array( 'strategy' => 'defer', 'in_footer' => true )
 	);
 
-	// Remove default WP block library CSS on front page
-	if ( is_front_page() ) {
-		wp_dequeue_style( 'wp-block-library' );
-		wp_dequeue_style( 'wp-block-library-theme' );
-		wp_dequeue_style( 'global-styles' );
-	}
+	// Remove default WP styles that could conflict with the design
+	wp_dequeue_style( 'wp-block-library' );
+	wp_dequeue_style( 'wp-block-library-theme' );
+	wp_dequeue_style( 'global-styles' );
+	wp_dequeue_style( 'classic-theme-styles' );
 } );
+
+/* ------------------------------------------------------------------ */
+/*  Admin bar — hide so layout matches the preview exactly            */
+/* ------------------------------------------------------------------ */
+add_filter( 'show_admin_bar', '__return_false' );
 
 /* ------------------------------------------------------------------ */
 /*  Remove unnecessary head tags                                      */
