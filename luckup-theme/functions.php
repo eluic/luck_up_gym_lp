@@ -72,17 +72,22 @@ add_action( 'wp_enqueue_scripts', function () {
 		array( 'strategy' => 'defer', 'in_footer' => true )
 	);
 
-	// Remove default WP styles that could conflict with the design
-	wp_dequeue_style( 'wp-block-library' );
-	wp_dequeue_style( 'wp-block-library-theme' );
-	wp_dequeue_style( 'global-styles' );
-	wp_dequeue_style( 'classic-theme-styles' );
+	// トップページのみ: WP標準CSS・VKプラグインCSS を除外
+	if ( is_front_page() ) {
+		wp_dequeue_style( 'wp-block-library' );
+		wp_dequeue_style( 'wp-block-library-theme' );
+		wp_dequeue_style( 'global-styles' );
+		wp_dequeue_style( 'classic-theme-styles' );
+		// VK Blocks / Lightning 旧プラグイン
+		wp_dequeue_style( 'vkExUnit_common_style' );
+		wp_dequeue_style( 'vk-components-style' );
+		wp_dequeue_style( 'vkblocks-bootstrap' );
+		wp_dequeue_style( 'vk-blocks-build-css' );
+		wp_dequeue_style( 'veu-cta' );
+		wp_dequeue_style( 'vk-font-awesome' );
+		wp_dequeue_style( 'vk-swiper-style' );
+	}
 } );
-
-/* ------------------------------------------------------------------ */
-/*  Admin bar — hide so layout matches the preview exactly            */
-/* ------------------------------------------------------------------ */
-add_filter( 'show_admin_bar', '__return_false' );
 
 /* ------------------------------------------------------------------ */
 /*  Remove unnecessary head tags                                      */
@@ -105,7 +110,8 @@ require_once LUCKUP_DIR . '/inc/structured-data.php';
 /*  Helper: Get theme mod with fallback                               */
 /* ------------------------------------------------------------------ */
 function luckup_get( $key, $default = '' ) {
-	return get_theme_mod( $key, $default );
+	$value = get_theme_mod( $key, $default );
+	return ( '' === $value ) ? $default : $value;
 }
 
 /* ------------------------------------------------------------------ */

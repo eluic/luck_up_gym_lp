@@ -163,6 +163,7 @@ strong { font-weight: var(--fw-bold); }
   font-size: 1rem;
   transition: all var(--duration) var(--ease);
   text-align: center;
+  white-space: nowrap;
   line-height: 1.4;
 }
 
@@ -303,6 +304,7 @@ strong { font-weight: var(--fw-bold); }
   position: relative;
   padding: 0.25rem 0;
   transition: color var(--duration) var(--ease);
+  white-space: nowrap;
 }
 
 .header__nav-list a::after {

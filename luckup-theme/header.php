@@ -41,14 +41,10 @@ $cta_text  = esc_html( luckup_get( 'luckup_cta_text', 'LINEで無料相談する
 	<div class="header__inner">
 		<!-- Logo -->
 		<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="header__logo" aria-label="LUCK UP GYM ホーム">
-			<?php if ( has_custom_logo() ) :
-				the_custom_logo();
-			else : ?>
-				<span class="header__logo-text">
-					<span class="header__logo-main">LUCK UP</span>
-					<span class="header__logo-sub">GYM</span>
-				</span>
-			<?php endif; ?>
+			<span class="header__logo-text">
+				<span class="header__logo-main">LUCK UP</span>
+				<span class="header__logo-sub">GYM</span>
+			</span>
 		</a>
 
 		<!-- Desktop Navigation -->
